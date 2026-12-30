@@ -1,0 +1,1 @@
+{"name": "상공이 보카 드라이브 수능기초", "short_name": "보카 수능기초", "lang": "ko", "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#6cc5f5", "theme_color": "#6cc5f5", "icons": [{"src": "icon-192.png", "sizes": "192x192", "type": "image/png"}, {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"}]}
